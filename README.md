@@ -4,6 +4,9 @@ Beejan Technologies, a telecom company, faces challenges with fragmented custome
 This project outlines a conceptual end-to-end data pipeline that integrates, cleans, and enriches this data to deliver actionable insights for management and operations.
 
 ---
+## Conceptual Design
+<img width="400" height="353" alt="Screenshot 2026-08-30 233844" src="https://github.com/user-attachments/assets/274ad50d-2365-459d-b5f1-925751d19302" />
+
 
 ## Source Identification
 Data is ingested from four channels:
